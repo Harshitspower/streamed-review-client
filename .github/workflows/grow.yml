@@ -1,0 +1,15 @@
+name: Maintain code and publish examples
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '31 2 * * *'
+concurrency:
+  group: maintain-default-branch
+  cancel-in-progress: false
+jobs:
+  maintain:
+    permissions:
+      contents: write
+    uses: Harshitspower/ai-engineering-labs/.github/workflows/workbench.yml@172025954b62af2fa7b1452c5f31016f76f6bfdb
+    with:
+      tools_ref: 172025954b62af2fa7b1452c5f31016f76f6bfdb
