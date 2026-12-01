@@ -1,0 +1,9 @@
+: heartbeat
+
+data: {"status":"Reading the three example documents"}
+
+data: {"content":"Review the difference of ₹50,000."}
+
+data: {"content":" Compare the cited source cells.","done":true}
+
+: end of sample
