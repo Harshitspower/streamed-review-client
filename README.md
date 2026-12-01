@@ -27,3 +27,5 @@ The decoder preserves partial UTF-8 sequences, accepts CR, LF and CRLF line endi
 This project implements the JSON-over-SSE subset used by the example, including a terminal error event. Reconnection, event IDs and deciding whether an interrupted review can be resumed belong to the API contract. The included tests exercise byte splits, invalid data, bounds and premature closure.
 
 Node.js 22+ and the standard library. [Harshit's engineering portfolio](https://github.com/Harshitspower)
+
+[View the verified CLI example and its output](docs/example-output.md).
